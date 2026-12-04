@@ -11,13 +11,13 @@ import os
 
 ENTRY = """Seven-Day Desk-Break Plan — 5 minutes a day, no equipment, at your desk.
 
-Mon 10:00 — Neck & shoulders: slow neck rolls, 5 each way; shoulder rolls, 10 backward; ear-to-shoulder hold, 10 seconds each side.
-Tue 11:00 — Eye rest: look 20 feet away for 20 seconds, 5 times; blink slowly 10 times; eyes closed: breathe in 4, out 6, ×4.
-Wed 14:00 — Posture reset: sit tall, squeeze shoulder blades, hold 10 seconds ×5; chin tucks, 10 slow reps.
-Thu 10:30 — Back & spine: seated twist each side 15 seconds ×2; arms overhead, hold 10 seconds ×3.
-Fri 15:00 — Hands & wrists: wrist circles, 10 each way; fingers spread wide, hold 5 seconds ×5; shake hands loose for 20 seconds.
-Sat 10:00 — Whole body: neck rolls 5 each way, shoulder rolls 10 backward, seated twist each side 15 seconds, then 5 slow breaths.
-Sun — Rest & review: neck rolls, shoulder rolls and wrist circles, 5 each, then note your best day for next week. Stop any move that hurts; keep everything gentle.
+Mon 10:00 — Neck rescue: neck rolls, 5 each way; shoulder rolls, 10 backward; ear-to-shoulder holds, 10 seconds a side.
+Tue 11:00 — Eye rest (20-20-20 rule): gaze 20 feet away, 20 seconds ×5; blink ×10; eyes closed, breathe in 4, out 6, ×4.
+Wed 14:00 — Posture reset: feet flat, screen eye-level; shoulder-blade squeeze, hold 10 seconds ×5; chin tucks ×10.
+Thu 10:30 — Back & spine: seated twist, 15 seconds each side ×2; arms overhead, 10 seconds ×3; stand, shoulder rolls ×10.
+Fri 15:00 — Hands & wrists: wrist circles, 10 each way; fingers spread wide, hold 5 seconds ×5; shake hands loose 20 seconds.
+Sat 10:00 — Whole body: neck rolls ×5 each way, shoulder rolls ×10 back, seated twist 15 seconds a side, then 5 breaths.
+Sun — Rest & review: neck rolls, shoulder rolls, wrist circles ×5 each; seated twist 15 seconds a side; 5 breaths, in 4 out 6; note your best day. Stop any move that hurts; never force a stretch.
 """
 
 
